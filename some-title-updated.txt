@@ -1,0 +1,1 @@
+a:4:{s:5:"title";s:18:"some title updated";s:4:"text";s:65:"Текст после первого редактирования";s:6:"author";s:4:"Ivan";s:9:"published";s:19:"2025-12-29 16:14:54";}
